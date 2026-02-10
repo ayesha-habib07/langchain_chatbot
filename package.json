@@ -17,10 +17,9 @@
     "@langchain/mongodb": "^1.0.0",
     "@langchain/openai": "^1.0.0",
     "@langchain/tavily": "^1.0.0",
-    "dotenv": "^17.2.3",
+    "dotenv": "^16.6.1",
     "langchain": "^1.0.2",
     "next": "16.0.1",
-    "openai": "^6.7.0",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "tavily": "^1.0.2"

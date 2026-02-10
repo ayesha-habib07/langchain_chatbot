@@ -36,13 +36,13 @@ export async function POST(req) {
     //   apiKey: process.env.GOOGLE_API_KEY,
     // });
 
-const model = new ChatGroq({
-    apiKey: process.env.GROQ_API_KEY,
-    // model: "openai/gpt-oss-120b",
-    model: "llama-3.3-70b-versatile",
-    temperature: 0.7,
-    maxTokens: 2048,
-})
+    const model = new ChatGroq({
+      apiKey: process.env.GROQ_API_KEY,
+      // model: "openai/gpt-oss-120b",
+      model: "llama-3.3-70b-versatile",
+      temperature: 0.7,
+      maxTokens: 2048,
+    })
 
     // 3. Memory (per-session), it is stored like in a RAM when we restart or refresh the memory will be lost, just conversational memory.
     let memory = sessions.get(sessionId);
@@ -118,7 +118,7 @@ const model = new ChatGroq({
       result?.output ||
       "Sorry, I couldn’t generate a response.";
 
-    console.log("🧠 GENIUS AI:", reply);    
+    console.log("🧠 GENIUS AI:", reply);
     return NextResponse.json({ reply });
   } catch (err) {
     console.error("Chat API error", err);
@@ -129,7 +129,7 @@ const model = new ChatGroq({
 
 
 
- 
+
 
 
 
